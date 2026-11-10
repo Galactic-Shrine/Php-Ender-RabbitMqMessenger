@@ -1,0 +1,25 @@
+{
+  "name": "ender/messenger-rabbitmq",
+  "description": "Optional AMQP 0-9-1 RabbitMQ transport for Ender Messenger.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/messenger": "^0.1",
+    "ender/identity-contracts": "^0.1"
+  },
+  "suggest": {
+    "php-amqplib/php-amqplib": "^3.7 required for PhpAmqpLibChannel."
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Bridge\\RabbitMqMessenger\\": ""
+    }
+  },
+  "authors": [
+    {
+      "name": "Damien James Ramon",
+      "email": "kizuna@galactic-shrine.com"
+    }
+  ]
+}
