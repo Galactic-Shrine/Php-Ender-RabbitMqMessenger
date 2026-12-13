@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Sambungan kanggo kue pesan iku ora tidak tersedia.",
+  "ender.messenger.delivery_invalid": "Pesan sing dijawab ora tidak sah.",
+  "ender.messenger.delivery_unreadable": "Pesan sing ora bisa dibaca.",
+  "ender.messenger.queue_name_invalid": "Panggilan sing ora ing nama panggilan sing tidak sah."
+}

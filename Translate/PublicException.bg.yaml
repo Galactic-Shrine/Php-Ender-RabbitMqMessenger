@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Връзката към опашката за съобщения е недостъпна."
+ender.messenger.delivery_invalid: "Съобщението е невалидно."
+ender.messenger.delivery_unreadable: "Полученото съобщение не може да бъде прочетено."
+ender.messenger.queue_name_invalid: "Името на опашката за съобщение е невалидно."

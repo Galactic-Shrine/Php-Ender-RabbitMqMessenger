@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "З'єднання до черг повідомлення недоступне."
+ender.messenger.delivery_invalid: "Надіслане повідомлення недійсне."
+ender.messenger.delivery_unreadable: "Одержане повідомлення не може бути прочитано."
+ender.messenger.queue_name_invalid: "Назва черги повідомлення недійсна."

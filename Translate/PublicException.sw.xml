@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Uunganisho wa mstari wa ujumbe haupatikani.</text>
+  <text key="ender.messenger.delivery_invalid">Ujumbe uliopokelewa ni batili.</text>
+  <text key="ender.messenger.delivery_unreadable">Ujumbe uliopokelewa haukuweza kusomwa.</text>
+  <text key="ender.messenger.queue_name_invalid">Jina la barua pepe ni batili.</text>
+</translations>

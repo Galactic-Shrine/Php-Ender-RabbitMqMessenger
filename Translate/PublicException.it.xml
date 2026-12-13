@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">La connessione alla coda dei messaggi non è disponibile.</text>
+  <text key="ender.messenger.delivery_invalid">Il messaggio ricevuto non è valido.</text>
+  <text key="ender.messenger.delivery_unreadable">Il messaggio ricevuto non poteva essere letto.</text>
+  <text key="ender.messenger.queue_name_invalid">Il nome della coda del messaggio non è valido.</text>
+</translations>

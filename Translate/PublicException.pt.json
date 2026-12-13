@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "A ligação à fila de mensagens não está disponível.",
+  "ender.messenger.delivery_invalid": "A mensagem recebida é inválida.",
+  "ender.messenger.delivery_unreadable": "A mensagem recebida não pôde ser lida.",
+  "ender.messenger.queue_name_invalid": "O nome da fila de mensagens é inválido."
+}

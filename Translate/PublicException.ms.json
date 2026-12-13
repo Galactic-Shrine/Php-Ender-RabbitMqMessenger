@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Sambungan ke antrian pesan tidak tersedia.",
+  "ender.messenger.delivery_invalid": "Pesan yang diterima tidak sah.",
+  "ender.messenger.delivery_unreadable": "Pesan yang diterima tidak dapat dibaca.",
+  "ender.messenger.queue_name_invalid": "Nama antrian pesan tidak sah."
+}

@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Savienojums ar vēstuļu rindu nav pieejams.",
+  "ender.messenger.delivery_invalid": "Saņemtā vēstule nav derīga.",
+  "ender.messenger.delivery_unreadable": "Saņemto vēstuli nevarēja nolasīt.",
+  "ender.messenger.queue_name_invalid": "Ziņojuma rindas nosaukums nav derīgs."
+}

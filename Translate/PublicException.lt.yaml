@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Jungtis su pranešimų eile neprieinama."
+ender.messenger.delivery_invalid: "Gaunamas laiškas yra neteisingas."
+ender.messenger.delivery_unreadable: "Gautų žinučių nepavyko perskaityti."
+ender.messenger.queue_name_invalid: "Laiško eilės pavadinimas neteisingas."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">د پیژندل سره د پیژندل سره د اتصال نه ده.</text>
+  <text key="ender.messenger.delivery_invalid">د موصول شوي پیغام نښلول دی.</text>
+  <text key="ender.messenger.delivery_unreadable">د موصول شوي پیغام په لګښت کې نلري.</text>
+  <text key="ender.messenger.queue_name_invalid">د پیغام quue نام نلد دی.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Die verbinding met die boodskap keuse is nie beskikbaar nie.</text>
+  <text key="ender.messenger.delivery_invalid">Die boodskap wat jy ontvang, is ongeldig.</text>
+  <text key="ender.messenger.delivery_unreadable">Die ontvangende boodskap kan nie lees nie.</text>
+  <text key="ender.messenger.queue_name_invalid">Die boodskap quue naam is vals.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Połączenie z kolejką wiadomości jest niedostępne.</text>
+  <text key="ender.messenger.delivery_invalid">Otrzymana wiadomość jest nieprawidłowa.</text>
+  <text key="ender.messenger.delivery_unreadable">Otrzymana wiadomość nie mogła być odczytana.</text>
+  <text key="ender.messenger.queue_name_invalid">Nazwa kolejki wiadomości jest nieprawidłowa.</text>
+</translations>

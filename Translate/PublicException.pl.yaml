@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Połączenie z kolejką wiadomości jest niedostępne."
+ender.messenger.delivery_invalid: "Otrzymana wiadomość jest nieprawidłowa."
+ender.messenger.delivery_unreadable: "Otrzymana wiadomość nie mogła być odczytana."
+ender.messenger.queue_name_invalid: "Nazwa kolejki wiadomości jest nieprawidłowa."

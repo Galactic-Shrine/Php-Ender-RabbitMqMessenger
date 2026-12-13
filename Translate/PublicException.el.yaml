@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Η σύνδεση με την ουρά μηνύματος δεν είναι διαθέσιμη."
+ender.messenger.delivery_invalid: "Το λαμβανόμενο μήνυμα είναι άκυρο."
+ender.messenger.delivery_unreadable: "Το μήνυμα που έλαβε δεν ήταν δυνατό να διαβαστεί."
+ender.messenger.queue_name_invalid: "Το όνομα της ουράς μηνύματος δεν είναι έγκυρο."

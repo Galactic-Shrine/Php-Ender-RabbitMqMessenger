@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Povezivanje s porukom je nedostupno."
+ender.messenger.delivery_invalid: "Prihvaćena poruka je nevažeća."
+ender.messenger.delivery_unreadable: "Prihvaćena poruka se ne može pročitati."
+ender.messenger.queue_name_invalid: "Ime poruke je nevažeće."

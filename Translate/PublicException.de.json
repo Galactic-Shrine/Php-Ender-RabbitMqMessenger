@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Die Verbindung zur Nachrichtenwarteschlange ist nicht verfügbar.",
+  "ender.messenger.delivery_invalid": "Die empfangene Nachricht ist ungültig.",
+  "ender.messenger.delivery_unreadable": "Die empfangene Nachricht konnte nicht gelesen werden.",
+  "ender.messenger.queue_name_invalid": "Der Name der Nachrichtenwarteschlange ist ungültig."
+}

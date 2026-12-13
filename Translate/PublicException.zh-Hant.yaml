@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "無法接通信件列。"
+ender.messenger.delivery_invalid: "已收訊息不合法。"
+ender.messenger.delivery_unreadable: "已收訊息無法被讀取。"
+ender.messenger.queue_name_invalid: "信件列名稱不合法。"

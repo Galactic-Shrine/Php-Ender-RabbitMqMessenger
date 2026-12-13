@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">ການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.messenger.delivery_invalid">ສະພາບອາກາດທີ່ໄດ້ຮັບໄດ້ຖືກຕ້ອງ.</text>
+  <text key="ender.messenger.delivery_unreadable">ຄວາມຄິດເຫັນທີ່ທ່ານໄດ້ຮັບບໍ່ສາມາດໄດ້ຮັບການເຂົ້າໄປ.</text>
+  <text key="ender.messenger.queue_name_invalid">ລະຫັດ QR ທີ່ຖືກຕ້ອງ.</text>
+</translations>

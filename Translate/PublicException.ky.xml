@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Билдирүү кезеги менен байланыш жок.</text>
+  <text key="ender.messenger.delivery_invalid">Алынган билдирүү жараксыз.</text>
+  <text key="ender.messenger.delivery_unreadable">Ал кабарды окууга мүмкүн эмес болчу.</text>
+  <text key="ender.messenger.queue_name_invalid">Билдирүү кезегинин аталышы жараксыз.</text>
+</translations>

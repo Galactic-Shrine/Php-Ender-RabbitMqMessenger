@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="so" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.channel_unavailable" xml:space="preserve"><source>The connection to the message queue is unavailable.</source><target>Haku soo xiriir ka mid ah oo ku saabsan ku saabsan ku saabsan ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_invalid" xml:space="preserve"><source>The received message is invalid.</source><target>Waxaan ku saabsan in aad ku saabsan in aad ku saabsan in aad ku saabsan in aad ku saabsan.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_unreadable" xml:space="preserve"><source>The received message could not be read.</source><target>Ma soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</target></trans-unit>
+      <trans-unit id="ender.messenger.queue_name_invalid" xml:space="preserve"><source>The message queue name is invalid.</source><target>Haku ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan</target></trans-unit>
+    </body>
+  </file>
+</xliff>

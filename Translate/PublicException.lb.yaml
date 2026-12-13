@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "D'Verbindung zu der Message Quelle ass un verfügbar."
+ender.messenger.delivery_invalid: "De Message ass invalid."
+ender.messenger.delivery_unreadable: "De Message kann net geléiert ginn."
+ender.messenger.queue_name_invalid: "De Message Queue Numm ass invalid."

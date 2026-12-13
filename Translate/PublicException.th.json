@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "ไม่สามารถเชื่อมต่อไปยังคิวจดหมายได้",
+  "ender.messenger.delivery_invalid": "จดหมายที่ได้รับไม่ถูกต้อง",
+  "ender.messenger.delivery_unreadable": "ไม่สามารถอ่านจดหมายที่ได้รับได้",
+  "ender.messenger.queue_name_invalid": "ชื่อคิวจดหมายไม่ถูกต้อง"
+}

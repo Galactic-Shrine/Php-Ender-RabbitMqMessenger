@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Pripojenie k fronte správy je nedostupné."
+ender.messenger.delivery_invalid: "Prijatá správa je neplatná."
+ender.messenger.delivery_unreadable: "Prijatá správa nemohla byť prečítaná."
+ender.messenger.queue_name_invalid: "Názov fronty správy je neplatný."

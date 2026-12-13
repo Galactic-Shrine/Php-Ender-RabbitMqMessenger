@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Koneksi ke antrian pesan tidak tersedia.</text>
+  <text key="ender.messenger.delivery_invalid">Pesan yang diterima tidak valid.</text>
+  <text key="ender.messenger.delivery_unreadable">Pesan yang diterima tidak dapat dibaca.</text>
+  <text key="ender.messenger.queue_name_invalid">Nama antrian pesan tidak valid.</text>
+</translations>

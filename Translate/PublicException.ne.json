@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "संदेशको कवरेजको कनेक्टिविटी उपलब्ध छैन ।",
+  "ender.messenger.delivery_invalid": "यसका लागि प्राप्त संदेश अयोग्य छ ।",
+  "ender.messenger.delivery_unreadable": "यसका लागि प्राप्त संदेश पढ़ाई हुन सकेन ।",
+  "ender.messenger.queue_name_invalid": "यसका नाम अयोग्य हो ।"
+}

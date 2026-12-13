@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "无法连接到信件队列。",
+  "ender.messenger.delivery_invalid": "收到的消息无效。",
+  "ender.messenger.delivery_unreadable": "无法读取收到的消息。",
+  "ender.messenger.queue_name_invalid": "信件队列名称无效。"
+}

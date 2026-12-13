@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">无法连接到信件队列。</text>
+  <text key="ender.messenger.delivery_invalid">收到的消息无效。</text>
+  <text key="ender.messenger.delivery_unreadable">无法读取收到的消息。</text>
+  <text key="ender.messenger.queue_name_invalid">信件队列名称无效。</text>
+</translations>

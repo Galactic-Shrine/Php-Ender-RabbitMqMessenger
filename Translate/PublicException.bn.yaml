@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "সংযোগ উপলব্ধ নয় ।"
+ender.messenger.delivery_invalid: "প্রাপ্ত বার্তা বৈধ নয়।"
+ender.messenger.delivery_unreadable: "বার্তা প্রাপ্ত করতে ব্যর্থ।"
+ender.messenger.queue_name_invalid: "অবৈধ সারি নম্বর ।"

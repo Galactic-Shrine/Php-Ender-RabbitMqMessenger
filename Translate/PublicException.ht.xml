@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Koneksyon nan yon mesaj ki pa disponib.</text>
+  <text key="ender.messenger.delivery_invalid">Yon mesaj ki te resevwa se inalye.</text>
+  <text key="ender.messenger.delivery_unreadable">Yon mesaj ki te resevwa pa ka rele.</text>
+  <text key="ender.messenger.queue_name_invalid">Nòm nan mesaj la ki se valab.</text>
+</translations>

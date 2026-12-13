@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Samskipti við skilaboðinu er ekki til staðar.",
+  "ender.messenger.delivery_invalid": "Vinsamleg skilaboð er óþekkt.",
+  "ender.messenger.delivery_unreadable": "Þessar skilaboð er ekki hægt að lesa.",
+  "ender.messenger.queue_name_invalid": "Námskeiðin er nefndin nefndin."
+}

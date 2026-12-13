@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "پیغام سے وابستگی غیر واضح ہے۔"
+ender.messenger.delivery_invalid: "یہ پیغام غلط نہیں ہے ۔"
+ender.messenger.delivery_unreadable: "جو پیغام ملا اُسے پڑھا نہ جا سکا ۔"
+ender.messenger.queue_name_invalid: "پیغام نامناسب ہے ۔"

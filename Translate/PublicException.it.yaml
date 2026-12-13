@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "La connessione alla coda dei messaggi non è disponibile."
+ender.messenger.delivery_invalid: "Il messaggio ricevuto non è valido."
+ender.messenger.delivery_unreadable: "Il messaggio ricevuto non poteva essere letto."
+ender.messenger.queue_name_invalid: "Il nome della coda del messaggio non è valido."

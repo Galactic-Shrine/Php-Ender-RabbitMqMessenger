@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "La conexión a la cola del mensaje no está disponible."
+ender.messenger.delivery_invalid: "El mensaje recibido es nulo."
+ender.messenger.delivery_unreadable: "El mensaje recibido no podía leerse."
+ender.messenger.queue_name_invalid: "El nombre de la cola del mensaje es nulo."

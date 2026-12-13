@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">இணையதளத்தில் இணையதளம் இணையதளம் இணையதளம் இணையதளம் இணையதளம் இணையதளம் இணையதளம்</text>
+  <text key="ender.messenger.delivery_invalid">அந்நிய செலாவணி அந்நிய செலாவணி அந்நிய செலாவணி</text>
+  <text key="ender.messenger.delivery_unreadable">கிடைத்த வசனத்தை எழுத முடியாது.</text>
+  <text key="ender.messenger.queue_name_invalid">The message quue name is invalid என்பார்கள்.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">I-connection ye-message quue ayikwazi.</text>
+  <text key="ender.messenger.delivery_invalid">I-Message ye-Message ye-Message ye-Message ye-Message ye-Message.</text>
+  <text key="ender.messenger.delivery_unreadable">I-Message ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle</text>
+  <text key="ender.messenger.queue_name_invalid">I-Name Queue ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name.</text>
+</translations>

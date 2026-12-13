@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Mezu-ilararako konexioa ez dago erabilgarri.</text>
+  <text key="ender.messenger.delivery_invalid">Jasotako mezua ez da baliozkoa.</text>
+  <text key="ender.messenger.delivery_unreadable">Jasotako mezua ezin izan da irakurri.</text>
+  <text key="ender.messenger.queue_name_invalid">Mezuaren ilararen izena baliogabea da.</text>
+</translations>

@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Mesaj kuyruğuna bağlantı mevcut değildir."
+ender.messenger.delivery_invalid: "Alınan mesaj geçersizdir."
+ender.messenger.delivery_unreadable: "Alınan mesaj okunamadı."
+ender.messenger.queue_name_invalid: "Mesaj kuyruğu adı geçersizdir."

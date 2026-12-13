@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Приклучокот на пораката е недостижен.",
+  "ender.messenger.delivery_invalid": "Приманата порака е невалидна.",
+  "ender.messenger.delivery_unreadable": "Приманата порака не може да се прочита.",
+  "ender.messenger.queue_name_invalid": "Името на пораката е невалидно."
+}

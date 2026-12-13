@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">সংযোগ উপলব্ধ নয় ।</text>
+  <text key="ender.messenger.delivery_invalid">প্রাপ্ত বার্তা বৈধ নয়।</text>
+  <text key="ender.messenger.delivery_unreadable">বার্তা প্রাপ্ত করতে ব্যর্থ।</text>
+  <text key="ender.messenger.queue_name_invalid">অবৈধ সারি নম্বর ।</text>
+</translations>

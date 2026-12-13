@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Подключение к очереди сообщений недоступно.</text>
+  <text key="ender.messenger.delivery_invalid">Полученное сообщение является недействительным.</text>
+  <text key="ender.messenger.delivery_unreadable">Полученное сообщение прочитать не удалось.</text>
+  <text key="ender.messenger.queue_name_invalid">Имя очереди сообщений недействительно.</text>
+</translations>

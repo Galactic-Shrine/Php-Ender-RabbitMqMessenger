@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "സന്ദേശത്തിന്റെ കോട്ടത്തിനുള്ള ബന്ധം ലഭ്യമല്ല."
+ender.messenger.delivery_invalid: "ലഭിച്ച സന്ദേശം അവിശ്വസനീയമാണ്."
+ender.messenger.delivery_unreadable: "ലഭിച്ച സന്ദേശം വായിക്കാനാവില്ല."
+ender.messenger.queue_name_invalid: "വാർത്തയുടെ പേരു അവിശ്വസനീയമാണ്."

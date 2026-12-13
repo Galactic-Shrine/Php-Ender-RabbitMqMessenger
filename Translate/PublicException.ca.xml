@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">La connexió a la cua de missatges no està disponible.</text>
+  <text key="ender.messenger.delivery_invalid">El missatge rebut no és vàlid.</text>
+  <text key="ender.messenger.delivery_unreadable">No s&#x27; ha pogut llegir el missatge rebut.</text>
+  <text key="ender.messenger.queue_name_invalid">El nom de la cua de missatges no és vàlid.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">La connectivitat a la cèlha de messatge es pas disponible.</text>
+  <text key="ender.messenger.delivery_invalid">Lo messatge recebut es inexistent.</text>
+  <text key="ender.messenger.delivery_unreadable">Lo missatge recebut se pòt pas legir.</text>
+  <text key="ender.messenger.queue_name_invalid">Lo nom del messatge es invalid.</text>
+</translations>

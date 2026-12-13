@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Ühendus sõnumijärjekorraga ei ole kättesaadav."
+ender.messenger.delivery_invalid: "Saadud kiri on vigane."
+ender.messenger.delivery_unreadable: "Saadud sõnumit ei olnud võimalik lugeda."
+ender.messenger.queue_name_invalid: "Kirjajärjekorra nimi on vigane."

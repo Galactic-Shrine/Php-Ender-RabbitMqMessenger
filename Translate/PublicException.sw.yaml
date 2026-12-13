@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Uunganisho wa mstari wa ujumbe haupatikani."
+ender.messenger.delivery_invalid: "Ujumbe uliopokelewa ni batili."
+ender.messenger.delivery_unreadable: "Ujumbe uliopokelewa haukuweza kusomwa."
+ender.messenger.queue_name_invalid: "Jina la barua pepe ni batili."

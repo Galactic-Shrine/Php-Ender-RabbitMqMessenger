@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Ukubonisa yonke imiphumela.</text>
+  <text key="ender.messenger.delivery_invalid">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.messenger.delivery_unreadable">Ukubonisa yonke imiphumela.</text>
+  <text key="ender.messenger.queue_name_invalid">Imikhiqizo Letihlobene</text>
+</translations>

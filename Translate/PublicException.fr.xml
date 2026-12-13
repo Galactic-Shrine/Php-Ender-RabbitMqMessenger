@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">La connexion à la file de messages est indisponible.</text>
+  <text key="ender.messenger.delivery_invalid">Le message reçu est invalide.</text>
+  <text key="ender.messenger.delivery_unreadable">Le message reçu n’a pas pu être lu.</text>
+  <text key="ender.messenger.queue_name_invalid">Le nom de la file de messages est invalide.</text>
+</translations>

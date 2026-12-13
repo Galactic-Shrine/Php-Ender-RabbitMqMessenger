@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "メッセージキューへの接続は利用できません。",
+  "ender.messenger.delivery_invalid": "受信したメッセージは無効です。",
+  "ender.messenger.delivery_unreadable": "受信したメッセージは読み込めません。",
+  "ender.messenger.queue_name_invalid": "メッセージのキュー名は無効です。"
+}

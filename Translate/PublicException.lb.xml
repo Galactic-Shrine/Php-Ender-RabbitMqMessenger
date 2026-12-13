@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">D&#x27;Verbindung zu der Message Quelle ass un verfügbar.</text>
+  <text key="ender.messenger.delivery_invalid">De Message ass invalid.</text>
+  <text key="ender.messenger.delivery_unreadable">De Message kann net geléiert ginn.</text>
+  <text key="ender.messenger.queue_name_invalid">De Message Queue Numm ass invalid.</text>
+</translations>

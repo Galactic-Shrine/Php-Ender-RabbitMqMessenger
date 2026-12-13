@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">mesaj sıra bağlantısı mövcuddur.</text>
+  <text key="ender.messenger.delivery_invalid">Alınan mesaj qeyd edilir.</text>
+  <text key="ender.messenger.delivery_unreadable">Alınan mesaj oxu bilmir.</text>
+  <text key="ender.messenger.queue_name_invalid">mesaj sıra adı qeydiyyatdan keçirilir.</text>
+</translations>

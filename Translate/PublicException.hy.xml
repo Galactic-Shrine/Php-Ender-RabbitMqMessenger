@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված։</text>
+  <text key="ender.messenger.delivery_invalid">Հրատարակված հաղորդագրությունը անպայման է.</text>
+  <text key="ender.messenger.delivery_unreadable">Հրատարակված հաղորդագրությունը չի կարելի կարդալ։</text>
+  <text key="ender.messenger.queue_name_invalid">Հրատարակման անունը անպայման է.</text>
+</translations>

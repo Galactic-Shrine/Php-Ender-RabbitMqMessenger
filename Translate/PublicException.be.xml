@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Заявы і абмоўкі пра абмежаванне адказнасці няма.</text>
+  <text key="ender.messenger.delivery_invalid">Заявы і абмоўкі пра абмежаванне адказнасці.</text>
+  <text key="ender.messenger.delivery_unreadable">Праведзеная праверка паказала, што ўстанова не працуе ўжо.</text>
+  <text key="ender.messenger.queue_name_invalid">Імёны дадзеных з&#x27;яўляюцца невялікімі.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Az üzenősorba való csatlakozás nem elérhető.</text>
+  <text key="ender.messenger.delivery_invalid">A kapott üzenet érvénytelen.</text>
+  <text key="ender.messenger.delivery_unreadable">A kapott üzenetet nem sikerült elolvasni.</text>
+  <text key="ender.messenger.queue_name_invalid">Az üzenetsor neve érvénytelen.</text>
+</translations>

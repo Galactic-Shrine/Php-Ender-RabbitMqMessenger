@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Връзката към опашката за съобщения е недостъпна.</text>
+  <text key="ender.messenger.delivery_invalid">Съобщението е невалидно.</text>
+  <text key="ender.messenger.delivery_unreadable">Полученото съобщение не може да бъде прочетено.</text>
+  <text key="ender.messenger.queue_name_invalid">Името на опашката за съобщение е невалидно.</text>
+</translations>

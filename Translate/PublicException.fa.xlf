@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.channel_unavailable" xml:space="preserve"><source>The connection to the message queue is unavailable.</source><target>ارتباط با صف پیام در دسترس نیست.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_invalid" xml:space="preserve"><source>The received message is invalid.</source><target>پیام دریافت شده بی اعتبار است.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_unreadable" xml:space="preserve"><source>The received message could not be read.</source><target>پیام دریافت شده را نمی توان خواند.</target></trans-unit>
+      <trans-unit id="ender.messenger.queue_name_invalid" xml:space="preserve"><source>The message queue name is invalid.</source><target>نام صف پیام بی اعتبار است.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "La connexion à la file de messages est indisponible."
+ender.messenger.delivery_invalid: "Le message reçu est invalide."
+ender.messenger.delivery_unreadable: "Le message reçu n’a pas pu être lu."
+ender.messenger.queue_name_invalid: "Le nom de la file de messages est invalide."

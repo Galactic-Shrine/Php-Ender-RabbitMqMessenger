@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Приклучокот на пораката е недостижен.</text>
+  <text key="ender.messenger.delivery_invalid">Приманата порака е невалидна.</text>
+  <text key="ender.messenger.delivery_unreadable">Приманата порака не може да се прочита.</text>
+  <text key="ender.messenger.queue_name_invalid">Името на пораката е невалидно.</text>
+</translations>

@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Anslutningen till meddelandeköen är inte tillgänglig."
+ender.messenger.delivery_invalid: "Det mottagna budskapet är ogiltigt."
+ender.messenger.delivery_unreadable: "Det mottagna meddelandet kunde inte läsas."
+ender.messenger.queue_name_invalid: "Budskapskönamnet är ogiltigt."

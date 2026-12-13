@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "La connexió a la cua de missatges no està disponible.",
+  "ender.messenger.delivery_invalid": "El missatge rebut no és vàlid.",
+  "ender.messenger.delivery_unreadable": "No s' ha pogut llegir el missatge rebut.",
+  "ender.messenger.queue_name_invalid": "El nom de la cua de missatges no és vàlid."
+}

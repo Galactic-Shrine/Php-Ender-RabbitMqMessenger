@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ne" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.channel_unavailable" xml:space="preserve"><source>The connection to the message queue is unavailable.</source><target>संदेशको कवरेजको कनेक्टिविटी उपलब्ध छैन ।</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_invalid" xml:space="preserve"><source>The received message is invalid.</source><target>यसका लागि प्राप्त संदेश अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_unreadable" xml:space="preserve"><source>The received message could not be read.</source><target>यसका लागि प्राप्त संदेश पढ़ाई हुन सकेन ।</target></trans-unit>
+      <trans-unit id="ender.messenger.queue_name_invalid" xml:space="preserve"><source>The message queue name is invalid.</source><target>यसका नाम अयोग्य हो ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

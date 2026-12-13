@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "ارتباط با صف پیام در دسترس نیست.",
+  "ender.messenger.delivery_invalid": "پیام دریافت شده بی اعتبار است.",
+  "ender.messenger.delivery_unreadable": "پیام دریافت شده را نمی توان خواند.",
+  "ender.messenger.queue_name_invalid": "نام صف پیام بی اعتبار است."
+}

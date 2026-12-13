@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">メッセージキューへの接続は利用できません。</text>
+  <text key="ender.messenger.delivery_invalid">受信したメッセージは無効です。</text>
+  <text key="ender.messenger.delivery_unreadable">受信したメッセージは読み込めません。</text>
+  <text key="ender.messenger.queue_name_invalid">メッセージのキュー名は無効です。</text>
+</translations>

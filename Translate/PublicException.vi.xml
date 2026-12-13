@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Kết nối tới hàng đợi thông điệp không sẵn sàng.</text>
+  <text key="ender.messenger.delivery_invalid">Thông điệp đã nhận là không hợp lệ.</text>
+  <text key="ender.messenger.delivery_unreadable">Không thể đọc thông điệp đã nhận.</text>
+  <text key="ender.messenger.queue_name_invalid">Tên hàng đợi thông điệp không hợp lệ.</text>
+</translations>

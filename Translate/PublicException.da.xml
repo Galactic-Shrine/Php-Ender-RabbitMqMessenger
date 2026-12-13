@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Forbindelsen til meddelelseskøen er ikke tilgængelig.</text>
+  <text key="ender.messenger.delivery_invalid">Den modtagne meddelelse er ugyldig.</text>
+  <text key="ender.messenger.delivery_unreadable">Den modtagne meddelelse kunne ikke læses.</text>
+  <text key="ender.messenger.queue_name_invalid">Brevkøens navn er ugyldigt.</text>
+</translations>

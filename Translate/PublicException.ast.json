@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "La conexión a la cueva de mensaxe nun ye disponible.",
+  "ender.messenger.delivery_invalid": "El mensaxe recibíu ye inadecuáu.",
+  "ender.messenger.delivery_unreadable": "El mensaxe recibíu nun pudo ser escoyíu.",
+  "ender.messenger.queue_name_invalid": "El nome de la mensaxe queue ye invalida."
+}

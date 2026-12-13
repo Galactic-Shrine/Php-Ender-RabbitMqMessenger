@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "The connection to the message queue is unavailable.",
+  "ender.messenger.delivery_invalid": "The received message is invalid.",
+  "ender.messenger.delivery_unreadable": "The received message could not be read.",
+  "ender.messenger.queue_name_invalid": "The message queue name is invalid."
+}

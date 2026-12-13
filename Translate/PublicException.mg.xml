@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Ny fifandraisana amin&#x27;ny hafatra dia tsy azo jerena.</text>
+  <text key="ender.messenger.delivery_invalid">Ny hafatra efa nandray dia tsy azo atao.</text>
+  <text key="ender.messenger.delivery_unreadable">Ny hafatra efa nandray dia tsy azo jerena.</text>
+  <text key="ender.messenger.queue_name_invalid">Ny anaran&#x27;ny mailaka dia tsy azo atao.</text>
+</translations>

@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Níl an nasc leis an scuaine teachtaireachta ar fáil.",
+  "ender.messenger.delivery_invalid": "Tá an teachtaireacht a fuarthas neamhbhailí.",
+  "ender.messenger.delivery_unreadable": "Níorbh fhéidir an teachtaireacht a fuarthas a léamh.",
+  "ender.messenger.queue_name_invalid": "Is é an t-ainm scuaine teachtaireacht neamhbhailí."
+}

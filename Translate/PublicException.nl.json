@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "De verbinding met de berichtenwachtrij is niet beschikbaar.",
+  "ender.messenger.delivery_invalid": "Het ontvangen bericht is ongeldig.",
+  "ender.messenger.delivery_unreadable": "Het ontvangen bericht kon niet gelezen worden.",
+  "ender.messenger.queue_name_invalid": "De naam in de wachtrij van het bericht is ongeldig."
+}

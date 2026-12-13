@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "הקשר ל תור ההודעה אינו זמין."
+ender.messenger.delivery_invalid: "המסר המתקבל הוא בלתי חוקי."
+ender.messenger.delivery_unreadable: "לא ניתן לקרוא את ההודעה המתקבלת."
+ender.messenger.queue_name_invalid: "שם תור ההודעה הוא לא חוקי."

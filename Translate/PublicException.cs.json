@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Spojení s frontou zpráv není k dispozici.",
+  "ender.messenger.delivery_invalid": "Přijatá zpráva je neplatná.",
+  "ender.messenger.delivery_unreadable": "Přijatá zpráva nemohla být přečtena.",
+  "ender.messenger.queue_name_invalid": "Název fronty zpráv je neplatný."
+}

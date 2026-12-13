@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Ang kaugnayan sa mensaheng queue ay hindi makukuha.",
+  "ender.messenger.delivery_invalid": "Ang tinanggap na mensahe ay walang bisa.",
+  "ender.messenger.delivery_unreadable": "Ang tinanggap na mensahe ay hindi mabasa.",
+  "ender.messenger.queue_name_invalid": "Walang bisa ang mensaheng queue na pangalan."
+}

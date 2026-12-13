@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Spojení s frontou zpráv není k dispozici.</text>
+  <text key="ender.messenger.delivery_invalid">Přijatá zpráva je neplatná.</text>
+  <text key="ender.messenger.delivery_unreadable">Přijatá zpráva nemohla být přečtena.</text>
+  <text key="ender.messenger.queue_name_invalid">Název fronty zpráv je neplatný.</text>
+</translations>

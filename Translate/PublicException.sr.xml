@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Веза за поруку није доступна.</text>
+  <text key="ender.messenger.delivery_invalid">Примљена порука је неважећа.</text>
+  <text key="ender.messenger.delivery_unreadable">Примљена порука се не може прочитати.</text>
+  <text key="ender.messenger.queue_name_invalid">Име поруке је немогуће.</text>
+</translations>

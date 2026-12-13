@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "والصلة بسؤال الرسالة غير متاحة.",
+  "ender.messenger.delivery_invalid": "الرسالة المستلمة باطلة",
+  "ender.messenger.delivery_unreadable": "ولا يمكن قراءة الرسالة الواردة.",
+  "ender.messenger.queue_name_invalid": "الإسم غير صحيح"
+}

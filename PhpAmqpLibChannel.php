@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\RabbitMqMessenger;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use RuntimeException;
 
 /**
@@ -17,7 +18,14 @@ final readonly class PhpAmqpLibChannel implements RabbitMqChannelInterface
     {
         if (!class_exists(\PhpAmqpLib\Channel\AMQPChannel::class)
             || !$Channel instanceof \PhpAmqpLib\Channel\AMQPChannel) {
-            throw new RuntimeException('php-amqplib/php-amqplib ^3.7 and an AMQPChannel are required.');
+            $Exception = new RuntimeException('php-amqplib/php-amqplib ^3.7 and an AMQPChannel are required.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.messenger.channel_unavailable',
+                );
+            }
+            throw $Exception;
         }
     }
 

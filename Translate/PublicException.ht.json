@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Koneksyon nan yon mesaj ki pa disponib.",
+  "ender.messenger.delivery_invalid": "Yon mesaj ki te resevwa se inalye.",
+  "ender.messenger.delivery_unreadable": "Yon mesaj ki te resevwa pa ka rele.",
+  "ender.messenger.queue_name_invalid": "Nòm nan mesaj la ki se valab."
+}

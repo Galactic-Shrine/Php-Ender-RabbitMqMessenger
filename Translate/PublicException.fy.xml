@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">De linking oan de messenger quue is noch oanbod.</text>
+  <text key="ender.messenger.delivery_invalid">De beskriuwing is in nije.</text>
+  <text key="ender.messenger.delivery_unreadable">De beskriuwing wie noch no te lêzen.</text>
+  <text key="ender.messenger.queue_name_invalid">De messenger quue namme is in nije.</text>
+</translations>

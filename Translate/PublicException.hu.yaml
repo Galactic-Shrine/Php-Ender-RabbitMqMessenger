@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Az üzenősorba való csatlakozás nem elérhető."
+ender.messenger.delivery_invalid: "A kapott üzenet érvénytelen."
+ender.messenger.delivery_unreadable: "A kapott üzenetet nem sikerült elolvasni."
+ender.messenger.queue_name_invalid: "Az üzenetsor neve érvénytelen."

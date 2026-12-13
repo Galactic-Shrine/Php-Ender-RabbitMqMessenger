@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "ການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ກັບການເຊື່ອມຕໍ່ແມ່ນບໍ່ມີ."
+ender.messenger.delivery_invalid: "ສະພາບອາກາດທີ່ໄດ້ຮັບໄດ້ຖືກຕ້ອງ."
+ender.messenger.delivery_unreadable: "ຄວາມຄິດເຫັນທີ່ທ່ານໄດ້ຮັບບໍ່ສາມາດໄດ້ຮັບການເຂົ້າໄປ."
+ender.messenger.queue_name_invalid: "ລະຫັດ QR ທີ່ຖືກຕ້ອງ."

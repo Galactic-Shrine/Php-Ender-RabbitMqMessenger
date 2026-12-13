@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Níl an nasc leis an scuaine teachtaireachta ar fáil.</text>
+  <text key="ender.messenger.delivery_invalid">Tá an teachtaireacht a fuarthas neamhbhailí.</text>
+  <text key="ender.messenger.delivery_unreadable">Níorbh fhéidir an teachtaireacht a fuarthas a léamh.</text>
+  <text key="ender.messenger.queue_name_invalid">Is é an t-ainm scuaine teachtaireacht neamhbhailí.</text>
+</translations>

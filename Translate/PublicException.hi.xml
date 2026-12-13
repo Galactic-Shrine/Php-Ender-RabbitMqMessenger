@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">संदेश कतार का संबंध अनुपलब्ध है।</text>
+  <text key="ender.messenger.delivery_invalid">प्राप्त संदेश अमान्य है।</text>
+  <text key="ender.messenger.delivery_unreadable">प्राप्त संदेश पढ़ा नहीं जा सकता।</text>
+  <text key="ender.messenger.queue_name_invalid">संदेश कतार नाम अमान्य है।</text>
+</translations>

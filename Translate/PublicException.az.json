@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "mesaj sıra bağlantısı mövcuddur.",
+  "ender.messenger.delivery_invalid": "Alınan mesaj qeyd edilir.",
+  "ender.messenger.delivery_unreadable": "Alınan mesaj oxu bilmir.",
+  "ender.messenger.queue_name_invalid": "mesaj sıra adı qeydiyyatdan keçirilir."
+}

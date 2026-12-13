@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "La ligo al la mesaĝo atendovico estas neatingebla."
+ender.messenger.delivery_invalid: "La ricevita mesaĝo estas malvalida."
+ender.messenger.delivery_unreadable: "La ricevita mesaĝo ne povus esti legita."
+ender.messenger.queue_name_invalid: "La mesaĝa atendonomo estas malvalida."

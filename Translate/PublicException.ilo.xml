@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Ti link iti messaging queue ket ti maysa ket ti maysa ket ti maysa ket ti maysa.</text>
+  <text key="ender.messenger.delivery_invalid">Kitaen dagiti ladawan ket Invalid.</text>
+  <text key="ender.messenger.delivery_unreadable">Kitaen dagiti ladawan ket saan a ladawan.</text>
+  <text key="ender.messenger.queue_name_invalid">Ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan ket ti maysa a pagarigan.</text>
+</translations>

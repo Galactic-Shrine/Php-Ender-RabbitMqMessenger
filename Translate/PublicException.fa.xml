@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">ارتباط با صف پیام در دسترس نیست.</text>
+  <text key="ender.messenger.delivery_invalid">پیام دریافت شده بی اعتبار است.</text>
+  <text key="ender.messenger.delivery_unreadable">پیام دریافت شده را نمی توان خواند.</text>
+  <text key="ender.messenger.queue_name_invalid">نام صف پیام بی اعتبار است.</text>
+</translations>

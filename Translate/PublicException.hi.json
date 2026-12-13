@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "संदेश कतार का संबंध अनुपलब्ध है।",
+  "ender.messenger.delivery_invalid": "प्राप्त संदेश अमान्य है।",
+  "ender.messenger.delivery_unreadable": "प्राप्त संदेश पढ़ा नहीं जा सकता।",
+  "ender.messenger.queue_name_invalid": "संदेश कतार नाम अमान्य है।"
+}

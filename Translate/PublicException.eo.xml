@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">La ligo al la mesaĝo atendovico estas neatingebla.</text>
+  <text key="ender.messenger.delivery_invalid">La ricevita mesaĝo estas malvalida.</text>
+  <text key="ender.messenger.delivery_unreadable">La ricevita mesaĝo ne povus esti legita.</text>
+  <text key="ender.messenger.queue_name_invalid">La mesaĝa atendonomo estas malvalida.</text>
+</translations>

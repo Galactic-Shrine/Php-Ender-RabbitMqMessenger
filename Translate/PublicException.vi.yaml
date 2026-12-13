@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Kết nối tới hàng đợi thông điệp không sẵn sàng."
+ender.messenger.delivery_invalid: "Thông điệp đã nhận là không hợp lệ."
+ender.messenger.delivery_unreadable: "Không thể đọc thông điệp đã nhận."
+ender.messenger.queue_name_invalid: "Tên hàng đợi thông điệp không hợp lệ."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Mesaj kuyruğuna bağlantı mevcut değildir.</text>
+  <text key="ender.messenger.delivery_invalid">Alınan mesaj geçersizdir.</text>
+  <text key="ender.messenger.delivery_unreadable">Alınan mesaj okunamadı.</text>
+  <text key="ender.messenger.queue_name_invalid">Mesaj kuyruğu adı geçersizdir.</text>
+</translations>

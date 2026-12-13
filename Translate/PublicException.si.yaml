@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "පණිවිඩයේ සබැඳිය ලබාගත නොහැකිය."
+ender.messenger.delivery_invalid: "ලැබෙන පණිවිඩය අසාර්ථකයි."
+ender.messenger.delivery_unreadable: "ලැබෙන පණිවිඩය කියවන්න බැහැ."
+ender.messenger.queue_name_invalid: "පණිවිඩය කුසලාන නම අසාර්ථකයි."

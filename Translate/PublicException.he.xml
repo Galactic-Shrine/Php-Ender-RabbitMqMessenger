@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">הקשר ל תור ההודעה אינו זמין.</text>
+  <text key="ender.messenger.delivery_invalid">המסר המתקבל הוא בלתי חוקי.</text>
+  <text key="ender.messenger.delivery_unreadable">לא ניתן לקרוא את ההודעה המתקבלת.</text>
+  <text key="ender.messenger.queue_name_invalid">שם תור ההודעה הוא לא חוקי.</text>
+</translations>

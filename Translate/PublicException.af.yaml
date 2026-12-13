@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Die verbinding met die boodskap keuse is nie beskikbaar nie."
+ender.messenger.delivery_invalid: "Die boodskap wat jy ontvang, is ongeldig."
+ender.messenger.delivery_unreadable: "Die ontvangende boodskap kan nie lees nie."
+ender.messenger.queue_name_invalid: "Die boodskap quue naam is vals."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">З&#x27;єднання до черг повідомлення недоступне.</text>
+  <text key="ender.messenger.delivery_invalid">Надіслане повідомлення недійсне.</text>
+  <text key="ender.messenger.delivery_unreadable">Одержане повідомлення не може бути прочитано.</text>
+  <text key="ender.messenger.queue_name_invalid">Назва черги повідомлення недійсна.</text>
+</translations>

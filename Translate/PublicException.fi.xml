@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Yhteys viestijonoon ei ole saatavilla.</text>
+  <text key="ender.messenger.delivery_invalid">Saatu viesti on virheellinen.</text>
+  <text key="ender.messenger.delivery_unreadable">Viestiä ei voitu lukea.</text>
+  <text key="ender.messenger.queue_name_invalid">Viestijonon nimi on virheellinen.</text>
+</translations>

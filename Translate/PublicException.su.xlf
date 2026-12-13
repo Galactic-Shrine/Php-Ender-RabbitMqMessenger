@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="su" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.channel_unavailable" xml:space="preserve"><source>The connection to the message queue is unavailable.</source><target>Sambungan ka kuota pesan teu tersedia.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_invalid" xml:space="preserve"><source>The received message is invalid.</source><target>Pesan anu dikirimkeun teu sah.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_unreadable" xml:space="preserve"><source>The received message could not be read.</source><target>Mesej ieu teu bisa dibaca.</target></trans-unit>
+      <trans-unit id="ender.messenger.queue_name_invalid" xml:space="preserve"><source>The message queue name is invalid.</source><target>Ngeunaan nama kue anu sah.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

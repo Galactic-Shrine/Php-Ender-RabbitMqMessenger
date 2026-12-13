@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Yhteys viestijonoon ei ole saatavilla.",
+  "ender.messenger.delivery_invalid": "Saatu viesti on virheellinen.",
+  "ender.messenger.delivery_unreadable": "Viestiä ei voitu lukea.",
+  "ender.messenger.queue_name_invalid": "Viestijonon nimi on virheellinen."
+}

@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Povezava s čakalno vrsto sporočila ni na voljo."
+ender.messenger.delivery_invalid: "Prejeto sporočilo je neveljavno."
+ender.messenger.delivery_unreadable: "Prejetega sporočila ni bilo moč prebrati."
+ender.messenger.queue_name_invalid: "Ime vrste sporočila je neveljavno."

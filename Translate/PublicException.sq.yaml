@@ -1,0 +1,4 @@
+ender.messenger.channel_unavailable: "Lidhja me rreshtin e mesazhit nuk është në dispozicion."
+ender.messenger.delivery_invalid: "Mesazhi i marrë është i pavlefshëm."
+ender.messenger.delivery_unreadable: "Mesazhi i marrë nuk mund të lexohet."
+ender.messenger.queue_name_invalid: "Emri i rreshtit të mesazhit është i pavlefshëm."

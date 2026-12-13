@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Подключение к очереди сообщений недоступно.",
+  "ender.messenger.delivery_invalid": "Полученное сообщение является недействительным.",
+  "ender.messenger.delivery_unreadable": "Полученное сообщение прочитать не удалось.",
+  "ender.messenger.queue_name_invalid": "Имя очереди сообщений недействительно."
+}

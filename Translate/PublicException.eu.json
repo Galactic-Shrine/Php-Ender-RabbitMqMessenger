@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Mezu-ilararako konexioa ez dago erabilgarri.",
+  "ender.messenger.delivery_invalid": "Jasotako mezua ez da baliozkoa.",
+  "ender.messenger.delivery_unreadable": "Jasotako mezua ezin izan da irakurri.",
+  "ender.messenger.queue_name_invalid": "Mezuaren ilararen izena baliogabea da."
+}

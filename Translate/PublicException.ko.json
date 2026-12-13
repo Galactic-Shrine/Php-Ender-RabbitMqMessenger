@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "메시지 큐에 대한 연결은 사용할 수 없습니다.",
+  "ender.messenger.delivery_invalid": "수신된 메시지는 유효하지 않습니다.",
+  "ender.messenger.delivery_unreadable": "수신된 메시지는 읽을 수 없습니다.",
+  "ender.messenger.queue_name_invalid": "메시지 큐 이름은 유효하지 않습니다."
+}

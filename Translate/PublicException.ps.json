@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "د پیژندل سره د پیژندل سره د اتصال نه ده.",
+  "ender.messenger.delivery_invalid": "د موصول شوي پیغام نښلول دی.",
+  "ender.messenger.delivery_unreadable": "د موصول شوي پیغام په لګښت کې نلري.",
+  "ender.messenger.queue_name_invalid": "د پیغام quue نام نلد دی."
+}

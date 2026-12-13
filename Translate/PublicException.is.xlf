@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="is" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.messenger.channel_unavailable" xml:space="preserve"><source>The connection to the message queue is unavailable.</source><target>Samskipti við skilaboðinu er ekki til staðar.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_invalid" xml:space="preserve"><source>The received message is invalid.</source><target>Vinsamleg skilaboð er óþekkt.</target></trans-unit>
+      <trans-unit id="ender.messenger.delivery_unreadable" xml:space="preserve"><source>The received message could not be read.</source><target>Þessar skilaboð er ekki hægt að lesa.</target></trans-unit>
+      <trans-unit id="ender.messenger.queue_name_invalid" xml:space="preserve"><source>The message queue name is invalid.</source><target>Námskeiðin er nefndin nefndin.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

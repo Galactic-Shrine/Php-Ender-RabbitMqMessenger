@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Conexiunea la coada de mesaje nu este disponibilă.",
+  "ender.messenger.delivery_invalid": "Mesajul primit nu este valid.",
+  "ender.messenger.delivery_unreadable": "Mesajul primit nu a putut fi citit.",
+  "ender.messenger.queue_name_invalid": "Numele cozii de mesaje este invalid."
+}

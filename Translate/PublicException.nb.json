@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Tilkobling til meldingskøen er utilgjengelig.",
+  "ender.messenger.delivery_invalid": "Den mottatte meldingen er ugyldig.",
+  "ender.messenger.delivery_unreadable": "Den mottatte meldingen kunne ikke leses.",
+  "ender.messenger.queue_name_invalid": "Navnet på meldingskøen er ugyldig."
+}

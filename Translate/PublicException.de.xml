@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Die Verbindung zur Nachrichtenwarteschlange ist nicht verfügbar.</text>
+  <text key="ender.messenger.delivery_invalid">Die empfangene Nachricht ist ungültig.</text>
+  <text key="ender.messenger.delivery_unreadable">Die empfangene Nachricht konnte nicht gelesen werden.</text>
+  <text key="ender.messenger.queue_name_invalid">Der Name der Nachrichtenwarteschlange ist ungültig.</text>
+</translations>

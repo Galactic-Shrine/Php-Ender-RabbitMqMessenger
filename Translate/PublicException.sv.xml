@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Anslutningen till meddelandeköen är inte tillgänglig.</text>
+  <text key="ender.messenger.delivery_invalid">Det mottagna budskapet är ogiltigt.</text>
+  <text key="ender.messenger.delivery_unreadable">Det mottagna meddelandet kunde inte läsas.</text>
+  <text key="ender.messenger.queue_name_invalid">Budskapskönamnet är ogiltigt.</text>
+</translations>

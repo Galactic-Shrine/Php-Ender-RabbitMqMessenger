@@ -1,0 +1,6 @@
+{
+  "ender.messenger.channel_unavailable": "Билдирүү кезеги менен байланыш жок.",
+  "ender.messenger.delivery_invalid": "Алынган билдирүү жараксыз.",
+  "ender.messenger.delivery_unreadable": "Ал кабарды окууга мүмкүн эмес болчу.",
+  "ender.messenger.queue_name_invalid": "Билдирүү кезегинин аталышы жараксыз."
+}

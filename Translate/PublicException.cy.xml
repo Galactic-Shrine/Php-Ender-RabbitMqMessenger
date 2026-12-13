@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Mae&#x27;r link i&#x27;r messenger quue yn cael ei ddefnyddio.</text>
+  <text key="ender.messenger.delivery_invalid">Mae&#x27;r messenger yn cael ei ddefnyddio.</text>
+  <text key="ender.messenger.delivery_unreadable">Mae&#x27;r messenger yn cael ei leedu.</text>
+  <text key="ender.messenger.queue_name_invalid">Mae&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil.</text>
+</translations>

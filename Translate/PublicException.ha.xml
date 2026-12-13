@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Sa&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an ka&#x27;an.</text>
+  <text key="ender.messenger.delivery_invalid">Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an.</text>
+  <text key="ender.messenger.delivery_unreadable">Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa.</text>
+  <text key="ender.messenger.queue_name_invalid">The message queue ne mai amfani.</text>
+</translations>

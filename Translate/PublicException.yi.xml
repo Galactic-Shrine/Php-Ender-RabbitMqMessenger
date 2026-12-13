@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">די קייט צו די קייט אין די קייט.</text>
+  <text key="ender.messenger.delivery_invalid">דער הודעה איז אַלוואל.</text>
+  <text key="ender.messenger.delivery_unreadable">דער הודעה אין די קריאה.</text>
+  <text key="ender.messenger.queue_name_invalid">דער שמו של דייויד איז אפקט.</text>
+</translations>

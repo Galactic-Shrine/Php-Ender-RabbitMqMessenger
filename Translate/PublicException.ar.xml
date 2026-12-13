@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">والصلة بسؤال الرسالة غير متاحة.</text>
+  <text key="ender.messenger.delivery_invalid">الرسالة المستلمة باطلة</text>
+  <text key="ender.messenger.delivery_unreadable">ولا يمكن قراءة الرسالة الواردة.</text>
+  <text key="ender.messenger.queue_name_invalid">الإسم غير صحيح</text>
+</translations>

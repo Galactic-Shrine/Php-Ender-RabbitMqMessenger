@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè.</text>
+  <text key="ender.messenger.delivery_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.messenger.delivery_unreadable">Tha sin dìreach lazy.</text>
+  <text key="ender.messenger.queue_name_invalid">The message quue name is invalid.</text>
+</translations>

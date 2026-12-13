@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.messenger.channel_unavailable">Ang kaugnayan sa mensaheng queue ay hindi makukuha.</text>
+  <text key="ender.messenger.delivery_invalid">Ang tinanggap na mensahe ay walang bisa.</text>
+  <text key="ender.messenger.delivery_unreadable">Ang tinanggap na mensahe ay hindi mabasa.</text>
+  <text key="ender.messenger.queue_name_invalid">Walang bisa ang mensaheng queue na pangalan.</text>
+</translations>
